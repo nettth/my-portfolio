@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Category Listings</title>
+    <style>
+	@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap');
+	
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f2ed;
+        }
+		h1, h2, h3, p, a {
+    font-family: 'Playfair Display', serif;
+}
+
+        header {
+            background: rgba(79, 95, 63);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 {
+            font-size: 22px;
+            letter-spacing: 1px;
+        }
+		
+		nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.7;
+        }
+		
+		nav a {
+            margin-left: 15px;
+        }
+
+
+        .places-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            padding: 50px;
+            justify-content: center;
+        }
+
+        .place-card {
+            background: white;
+            width: 260px;
+            padding: 15px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .place-card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .place-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .place-card a {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 18px;
+            background: #5c4033;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            transition: 0.3s;
+        }
+	     .place-card a:hover {
+            background: #3f2b21;
+            transform: scale(1.05);
+        }
+
+        .place-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+		
+
+		
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Cafe's Listings</h1>
+	<nav>
+	 <a href="index.html">Home</a>
+	</nav>
+</header>
+
+<section class="places-container">
+
+    <div class="place-card">
+        <img src="images/cush.jpg">
+        <h3>Cush Lounge Cafe Angeles</h3>
+        <a href="cafe2.html">View Details</a>
+    </div>
+
+    <div class="place-card">
+        <img src="images/retro.jpg">
+        <h3>Cafe Retro 252</h3>
+        <a href="cafe1.html">View Details</a>
+    </div>
+
+
+	
+	
+
+</section>
+
+</body>
+</html>
